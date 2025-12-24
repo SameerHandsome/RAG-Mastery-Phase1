@@ -1,0 +1,28 @@
+# Core Framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+pydantic==2.5.0
+python-multipart==0.0.6
+
+# Embeddings
+sentence-transformers==2.3.1
+transformers==4.36.0
+huggingface-hub==0.20.0
+torch==2.2.0
+
+# Vector Database
+qdrant-client==1.7.0
+
+# LLM Client
+requests==2.31.0
+
+# Prompt Engineering (minimal LangChain - only what we need)
+langchain-core==0.1.10
+langchain==0.1.0
+
+# Document Processing (direct libraries, no LangChain loaders)
+PyPDF2==3.0.1
+docx2txt==0.8
+
+# Utilities
+python-dotenv==1.0.0
